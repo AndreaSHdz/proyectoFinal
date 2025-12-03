@@ -1,0 +1,47 @@
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+.estrella {
+    font-size: 1.8rem;
+    color: #ddd;
+    cursor: pointer;
+    transition: color 0.2s;
+    margin: 0 2px;
+}
+
+.estrella.activa {
+    color: #ffc107;
+}
+
+.estrella.hover {
+    color: #ffca2c;
+}
+
+.promedio-estrellas {
+    color: #ffc107;
+    font-size: 1.2rem;
+}
+
+.navbar-warning {
+    background: linear-gradient(45deg, #ffc107, #ff8c00) !important;
+}
+
+#favoritasCount {
+    font-size: 1.2rem;
+}
+
+
+.pelicula-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.pelicula-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+
